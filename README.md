@@ -32,6 +32,9 @@ The implementation is informed by [SamurAIGPT/muapi-mcp-server](https://github.c
 
 ## Related Projects
 
+- [seedance-3-mcp](https://github.com/Anil-matcha/seedance-3-mcp) — Seedance 3.0 MCP server.
+- [seedance3-comfyui](https://github.com/Anil-matcha/seedance3-comfyui) — Seedance 3.0 ComfyUI nodes.
+- [n8n-nodes-seedance3](https://github.com/Anil-matcha/n8n-nodes-seedance3) — Seedance 3.0 n8n node.
 - [MuAPI Seedance 2.5](https://muapi.ai/seedance-2.5) — Model landing page and browser playground links for the Seedance 2.5 family.
 - [MuAPI MCP documentation](https://muapi.ai/docs/mcp) — Hosted MCP setup and tool-use guidance.
 - [MuAPI access keys](https://muapi.ai/access-keys) — Create the API key required by this server.
